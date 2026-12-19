@@ -25,12 +25,11 @@
         "php-http/client-common": "^2.1",
         "psy/psysh": "^0.12.4",
         "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
-        "se7enxweb/synergy": "~7.4.28",
+        "se7enxweb/synergy": "~7.4.29",
         "webmozart/assert": "^2.3"
     },
     "require-dev": {
         "mikey179/vfsstream": "^1.6",
-        "monolog/monolog": "^3.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
