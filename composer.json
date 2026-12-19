@@ -74,5 +74,7 @@
             "composer/package-versions-deprecated": true,
             "php-http/discovery": false
         }
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
