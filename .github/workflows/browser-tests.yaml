@@ -8,6 +8,7 @@ on:
 
 jobs:
     admin-ui:
+        if: github.repository_owner == 'ibexa'
         name: "Admin UI tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -18,6 +19,7 @@ jobs:
             timeout: 40
         secrets: inherit
     examples:
+        if: github.repository_owner == 'ibexa'
         name: "BehatBundle examples"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:

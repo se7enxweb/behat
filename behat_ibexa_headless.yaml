@@ -10,12 +10,12 @@ regression:
     suites:
         setup-headless:
             paths:
-                - '%paths.base%/vendor/ibexa/behat/features/personas'
-                - '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_styles.feature'
-                - '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_tags.feature'
+                - '%paths.base%/vendor/se7enxweb/behat/features/personas'
+                - '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_styles.feature'
+                - '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_tags.feature'
                 - '%paths.base%/vendor/ibexa/workflow/features/setup/setup_headless.feature'
-                - '%paths.base%/vendor/ibexa/behat/features/setup/loginMethods'
-                - '%paths.base%/vendor/ibexa/behat/features/setup/contentTranslation'
+                - '%paths.base%/vendor/se7enxweb/behat/features/setup/loginMethods'
+                - '%paths.base%/vendor/se7enxweb/behat/features/setup/contentTranslation'
                 - '%paths.base%/vendor/ibexa/product-catalog/features/setup/setup.feature'
                 - '%paths.base%/vendor/ibexa/connector-openai/features/setup/setup.feature'
                 - '%paths.base%/vendor/ibexa/product-catalog-date-time-attribute/features/setup/setup.feature'
@@ -31,12 +31,12 @@ regression:
                 - Ibexa\Migration\Behat\Context\MigrationContext
         headless:
             paths:
-                - '%paths.base%/vendor/ibexa/admin-ui/features/personas'
-                - '%paths.base%/vendor/ibexa/admin-ui/features/standard'
+                - '%paths.base%/vendor/se7enxweb/admin-ui/features/personas'
+                - '%paths.base%/vendor/se7enxweb/admin-ui/features/standard'
                 - '%paths.base%/vendor/ibexa/product-catalog/features/browser'
                 - '%paths.base%/vendor/ibexa/scheduler/features'
                 - '%paths.base%/vendor/ibexa/taxonomy/features'
-                - '%paths.base%/vendor/ibexa/user/features/browser'
+                - '%paths.base%/vendor/se7enxweb/user/features/browser'
                 - '%paths.base%/vendor/ibexa/version-comparison/features'
                 - '%paths.base%/vendor/ibexa/workflow/features/browser'
                 - '%paths.base%/vendor/ibexa/connector-ai/features/browser'

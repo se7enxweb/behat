@@ -1,3 +1,26 @@
+<!-- 7x fork section -->
+# se7enxweb/behat
+
+**7x fork of [ibexa/behat](https://github.com/ibexa/behat) for the Exponential Platform DXP 4.6 line**, maintained by
+[7x](https://se7enx.com).
+
+- Composer package `se7enxweb/behat`. It replaces `ibexa/behat`, so every package that requires the upstream name installs
+  this fork instead.
+- It requires 7x packages (`se7enxweb/*`) only, never the upstream `ibexa/*` names.
+- Symfony comes from [7x Synergy](https://github.com/se7enxweb/synergy) `~5.4.61`, the 7x continuation of Symfony.
+- PHP >=7.4 <8.8.
+- Versions continue upstream's numbering with a fourth position: upstream 4.6.33 is followed by 4.6.33.1,
+  4.6.33.2 and so on, so a 7x release always sorts above the upstream release it replaces.
+
+```bash
+composer require se7enxweb/behat:^4.6.33.1
+```
+
+Issues and pull requests: https://github.com/se7enxweb/behat. The upstream README follows unchanged.
+
+---
+<!-- /7x fork section -->
+
 # Ibexa BehatBundle
 
 Ibexa BehatBundle makes development of [Behat](https://behat.org/en/latest/) tests for [Ibexa DXP](https://developers.ibexa.co/) quicker and easier.
