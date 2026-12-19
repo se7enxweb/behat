@@ -45,6 +45,9 @@ class IbexaBehatExtension extends Extension implements PrependExtensionInterface
         $container->setParameter(self::BROWSER_DEBUG_INTERACTIVE_ENABLED, false);
     }
 
+    /**
+     * @param array<mixed> $config
+     */
     public function load(
         array $config,
         ContainerBuilder $container
