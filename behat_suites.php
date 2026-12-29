@@ -38,7 +38,7 @@ return (new Config())
                 UserContext::class,
                 ConfigurationContext::class
             )
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/examples')))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/examples')))
     ->withProfile((new Profile('setup'))
         ->withSuite((new Suite('volume-testing'))
             ->withContexts(
@@ -49,15 +49,15 @@ return (new Config())
                 TestContext::class,
                 UserContext::class
             )
-            ->withPaths('vendor/ibexa/behat/features/setup/volume/'))
+            ->withPaths('vendor/se7enxweb/behat/features/setup/volume/'))
         ->withSuite((new Suite('richtext-configuration'))
             ->withContexts(
                 ConfigurationContext::class,
                 FileContext::class
             )
             ->withPaths(
-                'vendor/ibexa/behat/features/setup/richtextConfiguration/custom_tags.feature',
-                'vendor/ibexa/behat/features/setup/richtextConfiguration/custom_styles.feature'
+                'vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_tags.feature',
+                'vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_styles.feature'
             ))
         ->withSuite((new Suite('personas'))
             ->withContexts(
@@ -67,29 +67,29 @@ return (new Config())
                 TestContext::class,
                 UserContext::class
             )
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/personas'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/personas'))
         ->withSuite((new Suite('URIElement'))
             ->withContexts(...$setupContexts)
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/siteaccessMatcher/URIElement.feature'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/siteaccessMatcher/URIElement.feature'))
         ->withSuite((new Suite('MapHost'))
             ->withContexts(...$setupContexts)
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/siteaccessMatcher/MapHost.feature'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/siteaccessMatcher/MapHost.feature'))
         ->withSuite((new Suite('MapURI'))
             ->withContexts(...$setupContexts)
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/siteaccessMatcher/MapURI.feature'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/siteaccessMatcher/MapURI.feature'))
         ->withSuite((new Suite('CompoundMapURIMapHost'))
             ->withContexts(...$setupContexts)
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/siteaccessMatcher/CompoundMapURIMapHost.feature'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/siteaccessMatcher/CompoundMapURIMapHost.feature'))
         ->withSuite((new Suite('multirepository'))
             ->withContexts(ConfigurationContext::class)
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/multirepository'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/multirepository'))
         ->withSuite((new Suite('login-methods'))
             ->withContexts(ConfigurationContext::class)
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/loginMethods'))
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/loginMethods'))
         ->withSuite((new Suite('content-translation'))
             ->withContexts(
                 ConfigurationContext::class,
                 LanguageContext::class,
                 TestContext::class
             )
-            ->withPaths('%paths.base%/vendor/ibexa/behat/features/setup/contentTranslation')));
+            ->withPaths('%paths.base%/vendor/se7enxweb/behat/features/setup/contentTranslation')));

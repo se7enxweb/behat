@@ -56,12 +56,12 @@ use Ibexa\User\Behat\Context\UserSettingsContext;
 use Ibexa\User\Behat\Context\UserSetupContext;
 
 return (new Config())
-    ->import('vendor/ibexa/behat/behat_suites.php')
-    ->import('vendor/ibexa/admin-ui/behat_suites.php')
-    ->import('vendor/ibexa/content-forms/behat_suites.php')
-    ->import('vendor/ibexa/http-cache/behat_suites.php')
-    ->import('vendor/ibexa/core/src/bundle/Core/behat_suites.php')
-    ->import('vendor/ibexa/user/behat_suites.php')
+    ->import('vendor/se7enxweb/behat/behat_suites.php')
+    ->import('vendor/se7enxweb/admin-ui/behat_suites.php')
+    ->import('vendor/se7enxweb/content-forms/behat_suites.php')
+    ->import('vendor/se7enxweb/http-cache/behat_suites.php')
+    ->import('vendor/se7enxweb/exponential-platform-dxp-core/src/bundle/Core/behat_suites.php')
+    ->import('vendor/se7enxweb/user/behat_suites.php')
     ->withProfile((new Profile('default', [
         'suites' => null,
     ]))
@@ -71,7 +71,7 @@ return (new Config())
         ->withTesterOptions((new TesterOptions())
             ->withErrorReporting(E_ALL & ~E_DEPRECATED))
         ->withExtension(new Extension(MinkExtension::class, [
-            'files_path' => '%paths.base%/vendor/ibexa/behat/src/lib/Behat/TestFiles/',
+            'files_path' => '%paths.base%/vendor/se7enxweb/behat/src/lib/Behat/TestFiles/',
             'base_url' => '%env(string:WEB_HOST)%',
             'browserkit_http' => null,
             'javascript_session' => 'selenium',
@@ -122,11 +122,11 @@ return (new Config())
                 ApiLanguageContext::class
             )
             ->withPaths(
-                '%paths.base%/vendor/ibexa/behat/features/personas',
-                '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_styles.feature',
-                '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_tags.feature',
-                '%paths.base%/vendor/ibexa/behat/features/setup/loginMethods',
-                '%paths.base%/vendor/ibexa/behat/features/setup/contentTranslation'
+                '%paths.base%/vendor/se7enxweb/behat/features/personas',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_styles.feature',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_tags.feature',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/loginMethods',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/contentTranslation'
             ))
         ->withSuite((new Suite('oss'))
             ->withContexts(
@@ -164,8 +164,8 @@ return (new Config())
                 MyDraftsContext::class
             )
             ->withPaths(
-                '%paths.base%/vendor/ibexa/admin-ui/features/personas',
-                '%paths.base%/vendor/ibexa/admin-ui/features/standard',
-                '%paths.base%/vendor/ibexa/user/features/browser'
+                '%paths.base%/vendor/se7enxweb/admin-ui/features/personas',
+                '%paths.base%/vendor/se7enxweb/admin-ui/features/standard',
+                '%paths.base%/vendor/se7enxweb/user/features/browser'
             )
             ->withFilter(new TagFilter('~@broken&&@IbexaOSS'))));

@@ -84,12 +84,12 @@ use Ibexa\Workflow\Behat\Context\WorkflowAdminContext;
 use Ibexa\Workflow\Behat\Context\WorkflowContext;
 
 return (new Config())
-    ->import('vendor/ibexa/behat/behat_suites.php')
-    ->import('vendor/ibexa/admin-ui/behat_suites.php')
-    ->import('vendor/ibexa/content-forms/behat_suites.php')
-    ->import('vendor/ibexa/http-cache/behat_suites.php')
-    ->import('vendor/ibexa/core/src/bundle/Core/behat_suites.php')
-    ->import('vendor/ibexa/user/behat_suites.php')
+    ->import('vendor/se7enxweb/behat/behat_suites.php')
+    ->import('vendor/se7enxweb/admin-ui/behat_suites.php')
+    ->import('vendor/se7enxweb/content-forms/behat_suites.php')
+    ->import('vendor/se7enxweb/http-cache/behat_suites.php')
+    ->import('vendor/se7enxweb/exponential-platform-dxp-core/src/bundle/Core/behat_suites.php')
+    ->import('vendor/se7enxweb/user/behat_suites.php')
     ->import('vendor/ibexa/product-catalog/behat_suites.php')
     ->import('vendor/ibexa/scheduler/behat_suites_headless.php')
     ->import('vendor/ibexa/taxonomy/behat_suites_headless.php')
@@ -115,7 +115,7 @@ return (new Config())
         ->withTesterOptions((new TesterOptions())
             ->withErrorReporting(E_ALL & ~E_DEPRECATED))
         ->withExtension(new Extension(MinkExtension::class, [
-            'files_path' => '%paths.base%/vendor/ibexa/behat/src/lib/Behat/TestFiles/',
+            'files_path' => '%paths.base%/vendor/se7enxweb/behat/src/lib/Behat/TestFiles/',
             'base_url' => '%env(string:WEB_HOST)%',
             'browserkit_http' => null,
             'javascript_session' => 'selenium',
@@ -178,12 +178,12 @@ return (new Config())
                 ContentViewContext::class
             )
             ->withPaths(
-                '%paths.base%/vendor/ibexa/behat/features/personas',
-                '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_styles.feature',
-                '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_tags.feature',
+                '%paths.base%/vendor/se7enxweb/behat/features/personas',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_styles.feature',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_tags.feature',
                 '%paths.base%/vendor/ibexa/workflow/features/setup/setup_experience.feature',
-                '%paths.base%/vendor/ibexa/behat/features/setup/loginMethods',
-                '%paths.base%/vendor/ibexa/behat/features/setup/contentTranslation',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/loginMethods',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/contentTranslation',
                 '%paths.base%/vendor/ibexa/page-builder/features/setup/setup.feature',
                 '%paths.base%/vendor/ibexa/product-catalog/features/setup/setup.feature',
                 '%paths.base%/vendor/ibexa/corporate-account/features/setup/setup.feature',
@@ -261,8 +261,8 @@ return (new Config())
                 SiteFactoryFrontendContext::class
             )
             ->withPaths(
-                '%paths.base%/vendor/ibexa/admin-ui/features/personas',
-                '%paths.base%/vendor/ibexa/admin-ui/features/standard',
+                '%paths.base%/vendor/se7enxweb/admin-ui/features/personas',
+                '%paths.base%/vendor/se7enxweb/admin-ui/features/standard',
                 '%paths.base%/vendor/ibexa/corporate-account/features/browser',
                 '%paths.base%/vendor/ibexa/fieldtype-page/features/eventSource',
                 '%paths.base%/vendor/ibexa/form-builder/features',
@@ -272,7 +272,7 @@ return (new Config())
                 '%paths.base%/vendor/ibexa/scheduler/features',
                 '%paths.base%/vendor/ibexa/segmentation/features',
                 '%paths.base%/vendor/ibexa/taxonomy/features',
-                '%paths.base%/vendor/ibexa/user/features/browser',
+                '%paths.base%/vendor/se7enxweb/user/features/browser',
                 '%paths.base%/vendor/ibexa/version-comparison/features',
                 '%paths.base%/vendor/ibexa/workflow/features/browser',
                 '%paths.base%/vendor/ibexa/connector-ai/features/browser',

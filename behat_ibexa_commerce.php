@@ -111,12 +111,12 @@ return (new Config())
                 NavigationContext::class
             )
             ->withPaths(
-                '%paths.base%/vendor/ibexa/behat/features/personas',
-                '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_styles.feature',
-                '%paths.base%/vendor/ibexa/behat/features/setup/richtextConfiguration/custom_tags.feature',
+                '%paths.base%/vendor/se7enxweb/behat/features/personas',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_styles.feature',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/richtextConfiguration/custom_tags.feature',
                 '%paths.base%/vendor/ibexa/workflow/features/setup/setup_experience.feature',
-                '%paths.base%/vendor/ibexa/behat/features/setup/loginMethods',
-                '%paths.base%/vendor/ibexa/behat/features/setup/contentTranslation',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/loginMethods',
+                '%paths.base%/vendor/se7enxweb/behat/features/setup/contentTranslation',
                 '%paths.base%/vendor/ibexa/page-builder/features/setup/setup.feature',
                 '%paths.base%/vendor/ibexa/product-catalog/features/setup/setup.feature',
                 '%paths.base%/vendor/ibexa/corporate-account/features/setup/setup.feature',
@@ -205,8 +205,8 @@ return (new Config())
                 SiteFactoryFrontendContext::class
             )
             ->withPaths(
-                '%paths.base%/vendor/ibexa/admin-ui/features/personas',
-                '%paths.base%/vendor/ibexa/admin-ui/features/standard',
+                '%paths.base%/vendor/se7enxweb/admin-ui/features/personas',
+                '%paths.base%/vendor/se7enxweb/admin-ui/features/standard',
                 '%paths.base%/vendor/ibexa/corporate-account/features/browser',
                 '%paths.base%/vendor/ibexa/fieldtype-page/features/eventSource',
                 '%paths.base%/vendor/ibexa/form-builder/features',
@@ -218,7 +218,7 @@ return (new Config())
                 '%paths.base%/vendor/ibexa/segmentation/features',
                 '%paths.base%/vendor/ibexa/storefront/features/browser',
                 '%paths.base%/vendor/ibexa/taxonomy/features',
-                '%paths.base%/vendor/ibexa/user/features/browser',
+                '%paths.base%/vendor/se7enxweb/user/features/browser',
                 '%paths.base%/vendor/ibexa/version-comparison/features',
                 '%paths.base%/vendor/ibexa/workflow/features/browser',
                 '%paths.base%/vendor/ibexa/shipping/features/browser',
