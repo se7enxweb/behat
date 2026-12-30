@@ -10,7 +10,7 @@ Feature: Example scenarios showing how to use steps involving Languages, Content
       | Field Type  | Name         | Identifier        | Required | Searchable | Translatable | Settings        |
       | Text line   | Name         | name	           | yes      | yes	       | yes          |                 |
       | <fieldType> | TestedField  | testedfield       | yes      | no	       | yes          | <fieldSettings> |
-    And I create "Folder" Content items in "Test Folder" in "pol-PL"
+    And I create "folder" Content items in "Test Folder" in "pol-PL"
       | name              | short_name          |
       | <contentTypeName> | <contentTypeName>   |
     And I create 2 "<contentTypeIdentifier>" Content items in "Test Folder/<contentTypeName>" in "pol-PL"
@@ -51,11 +51,11 @@ Feature: Example scenarios showing how to use steps involving Languages, Content
     And I create <contentTypeIdentifier> Content items in root in "eng-GB"
       | name              |
       | <contentTypeName> |
-    And I create "Folder" Content items in root in "eng-GB"
+    And I create "folder" Content items in root in "eng-GB"
       | name              | short_name      |
       | RelationFolder1   | RelationFolder1 |
       | RelationFolder2   | RelationFolder2 |
-    And I create "Image" Content items in "/Media/Images" in "eng-GB"
+    And I create "image" Content items in "/Media/Images" in "eng-GB"
       | name               |
       | ImageForImageAsset |
     When I edit "<contentTypeName>" Content item in "eng-GB"
