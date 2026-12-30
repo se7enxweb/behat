@@ -66,6 +66,14 @@ In order to run them, execute:
 - `bin/ibexabehat --profile=behat --suite=examples` (behat usage examples)
 - `bin/ibexabehat --profile=adminui --suite=adminui` (all AdminUI tests)
 
+### What the examples need
+
+The examples change your project. The example "Configure Varnish as http cache" sets `purge_type: varnish` and `purge_servers: ['http://web']` in `config/packages/ibexa.yaml`. From then on, every published content item sends a purge request to the host `web`. If no server answers there, the following examples stop with `Could not resolve host: web`.
+
+Run the examples in a project made for tests, and either:
+- have a cache server that accepts purge requests under the name `web`, or
+- change the address in `features/examples/configuration.feature`, and in `purge_servers` in `config/packages/ibexa.yaml` if the examples ran before.
+
 ## Previewing browser tests
 
 The Selenium Server container comes with VNC server that allows you to preview browser tests when they're running. It runs on port 5900 and is protected by password `secret`. 
