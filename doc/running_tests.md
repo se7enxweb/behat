@@ -68,11 +68,13 @@ In order to run them, execute:
 
 ### What the examples need
 
-The examples change your project. The example "Configure Varnish as http cache" sets `purge_type: varnish` and `purge_servers: ['http://web']` in `config/packages/ibexa.yaml`. From then on, every published content item sends a purge request to the host `web`. If no server answers there, the following examples stop with `Could not resolve host: web`.
+The examples change your project. The example "Configure Varnish as http cache" sets `purge_type: varnish` and `purge_servers: ['http://web']` in `config/packages/ibexa.yaml`. From the next test run on, every published content item sends a purge request to the host `web`. If no server answers there, the examples stop with `Could not resolve host: web`.
 
 Run the examples in a project made for tests, and either:
 - have a cache server that accepts purge requests under the name `web`, or
 - change the address in `features/examples/configuration.feature`, and in `purge_servers` in `config/packages/ibexa.yaml` if the examples ran before.
+
+The examples are written for a plain installation. The role example names the site accesses `site` and `admin`. In a project that names them differently it stops with `Limitations did not validate`.
 
 ## Previewing browser tests
 
