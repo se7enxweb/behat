@@ -12,6 +12,14 @@ The standard behat configuration file is [behat_ibexa_oss.php](https://github.co
 
 Behat profiles and suites are not defined in this file, but imported from files specified at the top.
 
+### The file .env.behat
+
+The recipe of this package adds `.env.behat` to your project. Its values are for tests only. Never use the `behat` environment for a site that others can reach.
+
+- Composer adds a marked block with a generated `APP_SECRET`, because `.env` of a new project has none.
+- The file is meant to be committed, like `.env.dev`. Put values that must stay private in `.env.behat.local`, which the project's `.gitignore` leaves out.
+- If your project already has a `.env.behat`, its content stays. The block is added at the end, so its `APP_SECRET` wins over an earlier one. You can delete the block if you want to keep your own value.
+
 ### Running browser tests
 
 If you want to run browser tests you need to have Selenium Server runnning. One way of doing this is running our Docker stack, which has built-in support for it: see [Ibexa Docker blueprints](https://github.com/ibexa/docker/blob/main/README.md#behat-and-selenium-use) documentation for more information.
@@ -57,6 +65,16 @@ By convention profiles and suites are defined in the `behat_suites.php` file in 
 In order to run them, execute:
 - `bin/ibexabehat --profile=behat --suite=examples` (behat usage examples)
 - `bin/ibexabehat --profile=adminui --suite=adminui` (all AdminUI tests)
+
+### What the examples need
+
+The examples change your project. The example "Configure Varnish as http cache" sets `purge_type: varnish` and `purge_servers: ['http://web']` in `config/packages/ibexa.yaml`. From the next test run on, every published content item sends a purge request to the host `web`. If no server answers there, the examples stop with `Could not resolve host: web`.
+
+Run the examples in a project made for tests, and either:
+- have a cache server that accepts purge requests under the name `web`, or
+- change the address in `features/examples/configuration.feature`, and in `purge_servers` in `config/packages/ibexa.yaml` if the examples ran before.
+
+The examples are written for a plain installation. The role example names the site accesses `site` and `admin`. In a project that names them differently it stops with `Limitations did not validate`.
 
 ## Previewing browser tests
 
